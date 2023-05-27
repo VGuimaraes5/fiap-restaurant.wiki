@@ -1,6 +1,6 @@
-* **Cliente**: Pessoa que interage com o sistema de auto atendimento e realiza um pedido.
-
 # Linguagem Ubíqua
+
+* **Cliente**: Pessoa que interage com o sistema de auto atendimento e realiza um pedido.
 
 * **Pedido**: Conjunto de produtos selecionados pelo cliente para a compra.
 
