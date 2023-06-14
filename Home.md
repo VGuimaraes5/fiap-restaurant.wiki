@@ -10,6 +10,4 @@ Projeto proposto pela pós graduação em arquitetura de software - FIAP + Alura
 
 ## Domain Driven Design (DDD)
 O DDD do projeto utilizando a técnica de Event Storm pode ser visualizado 
-[clicando aqui](https://miro.com/app/board/uXjVMFTGwlM=/?share_link_id=719129987566)
-
-[teste](https://miro.com/app/board/uXjVMFTGwlM=/?share_link_id=719129987566&moveToWidget=3458764557136127117&cot=10)
+[clicando aqui](https://miro.com/app/board/uXjVMFTGwlM=/?share_link_id=719129987566&moveToWidget=3458764557136127117&cot=10)
