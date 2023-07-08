@@ -2,15 +2,17 @@
 
 * **Cliente**: Pessoa que interage com o sistema de auto atendimento e realiza um pedido.
 
-* **Pedido**: Conjunto de produtos selecionados pelo cliente para a compra.
+* **Pedido**: Produto selecionado pelo cliente para a compra.
+
+* **Acompanhamento**: Pedidos agrupados por senha, onde contem o status de produção dos produtos comprados.
 
 * **Categorias**: Agrupamento de produtos similares, para serem exibidos em uma etapa específica do pedido (Ex: lanches, acompanhamentos, bebidas)
 
-* **Produtos**: Qualquer item individual e unitário do cardápio que pode ser selecionado no pedido
+* **Produtos**: Qualquer item individual e unitário do cardápio que pode ser selecionado como pedido
 
 * **Lanche**: Categoria de produto que agrega os sanduíches oferecidos no cardápio
 
-* **Acompanhamento**: Categoria de produtos adicionais aos lanches, para a montagem do pedido (Ex: batata frita, nuggets)
+* **Acompanhamento (categoria)**: Categoria de produtos adicionais aos lanches, para a montagem do pedido (Ex: batata frita, nuggets)
 
 * **Bebida**: Categoria de produtos, agrega todas as opções de bebidas disponíveis no cardápio
 
